@@ -1,0 +1,140 @@
+{
+    "title": "Visual Replay Tester",
+    "nav": {
+        "vision": "Vision",
+        "studio": "Studio",
+        "roadmap": "Roadmap"
+    },
+    "hero": {
+        "badge": "Semantic Visual Regression Platform",
+        "title_1": "Record like a Video.",
+        "title_2": "Verify with AI Intuition.",
+        "description": "Zero Code · Natural Language · AI Driven. An automation tool that understands \"Click the red login button\" without a single line of CSS selectors.",
+        "cta_install": "Install Core",
+        "cta_demo": "Watch Demo",
+        "cta_manual": "User Manual",
+        "coming_soon": "Coming soon, stay tuned"
+    },
+    "studio": {
+        "title": "The Recording Studio",
+        "description": "A \"What You See Is What You Get\" interface. Record interactions, and watch the AI generate natural language scripts instantly.",
+        "demo_label": "Natural Language · Pure Vision Demo"
+    },
+    "features": {
+        "embedded_recording": {
+            "title": "Embedded Recording",
+            "items": [
+                "Native Electron Listener",
+                "Zero-Dependency Replay",
+                "JSON Event Serialization",
+                "Seamless Integration"
+            ]
+        },
+        "visual_agent": {
+            "title": "Visual Agent (VL)",
+            "items": [
+                "DOM-Free Interaction",
+                "Pure Visual Perception",
+                "VLM Coordinate Inference",
+                "Canvas & Game Support"
+            ]
+        },
+        "custom_mcp": {
+            "title": "Custom MCP",
+            "items": [
+                "Local MCP Service",
+                "JS Injection Tools",
+                "Flexible Extensions",
+                "Lightweight Control"
+            ]
+        },
+        "playwright_mcp": {
+            "title": "Playwright MCP",
+            "items": [
+                "CDP Standard Protocol",
+                "A11y Tree Analysis",
+                "No Hallucinations",
+                "High Precision Ops"
+            ]
+        }
+    },
+    "architecture": {
+        "title": "Technical Architecture",
+        "description": "VRT bridges the gap between traditional automation and modern AI. We use Electron for the desktop experience, Playwright for robust browser control, and VL API for multimodal decision making.",
+        "visual_input": {
+            "title": "Visual Input",
+            "description": "Captures fixed viewport (1920x1080) screenshots at every action step."
+        },
+        "multimodal_inference": {
+            "title": "Multimodal Inference",
+            "description": "AI combines Image + Prompt to return precise (x,y) coordinates or verification confidence."
+        },
+        "diagram": {
+            "react_frontend": "React Frontend",
+            "renderer_process": "Renderer Process",
+            "electron_main": "Electron Main",
+            "orchestrator": "Orchestrator",
+            "browser_view": "BrowserView",
+            "target_window": "Target Window",
+            "recorder_manager": "Recorder Manager",
+            "state_logic": "State & Logic",
+            "playwright": "Playwright",
+            "broad_automation": "Broad Automation",
+            "visual_agent": "Visual Agent",
+            "pure_vision": "Pure Vision",
+            "mcp_client": "MCP Client",
+            "ai_protocol": "AI Protocol",
+            "ai_service": "AI Service",
+            "llm_inference": "LLM Inference",
+            "direct_control": "Direct Control"
+        }
+    },
+    "roadmap": {
+        "title": "Development Roadmap",
+        "phase1": {
+            "title": "Foundation & Recording",
+            "items": [
+                "Electron + Playwright Integration",
+                "Event Listening (Click/Nav)",
+                "Auto-Screenshot & JSON Generation"
+            ]
+        },
+        "phase2": {
+            "title": "AI Brain & Verification",
+            "items": [
+                "Connect VL Multimodal API",
+                "Implement Semantic Assertions",
+                "Confidence Scoring System"
+            ]
+        },
+        "phase3": {
+            "title": "Production Ready UI",
+            "items": [
+                "Debug vs Run Modes",
+                "Result Dashboard & Reporting",
+                "CI/CD Webhook Integration"
+            ]
+        }
+    },
+    "timeline_studio": {
+        "live_script": "Live Script",
+        "auto_generated": "Auto-Generated",
+        "record_next_step": "+ Record Next Step",
+        "debug_mode": "DEBUG MODE",
+        "mock_script": {
+            "step_1": "Click the red 'Login' button in the top right",
+            "step_2": "Enter 'user@example.com' into the email field",
+            "step_3": "Verify text 'Welcome, Zhang San' is visible"
+        }
+    },
+    "footer": {
+        "copyright": "© 2025 Visual Replay Tester. \"Build an automated UI testing framework\"",
+        "documentation": "Documentation",
+        "api": "API Reference",
+        "contact": "Contact"
+    },
+    "manual": {
+        "title": "AI Configuration Guide",
+        "description": "Operations required during AI configuration"
+    }
+}

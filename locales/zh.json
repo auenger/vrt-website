@@ -1,0 +1,140 @@
+{
+    "title": "Visual Replay Tester",
+    "nav": {
+        "vision": "愿景",
+        "studio": "工作室",
+        "roadmap": "路线图"
+    },
+    "hero": {
+        "badge": "语义化视觉回归测试平台",
+        "title_1": "像录视频一样测试。",
+        "title_2": "用 AI 直觉验证。",
+        "description": "零代码 · 自然语言 · AI 驱动。一个无需写 CSS 选择器，就能听懂“点击红色登录按钮”的自动化工具。",
+        "cta_install": "安装核心库",
+        "cta_demo": "查看演示",
+        "cta_manual": "使用手册",
+        "coming_soon": "还没上线 尽情期待"
+    },
+    "studio": {
+        "title": "录制工作室",
+        "description": "所见即所得的界面。录制交互操作，看着 AI 实时生成自然语言脚本。",
+        "demo_label": "自然语言交互 · 纯视觉方案演示"
+    },
+    "features": {
+        "embedded_recording": {
+            "title": "内嵌录制",
+            "items": [
+                "原生 Electron 监听",
+                "零依赖回放",
+                "JSON 事件序列化",
+                "无缝集成"
+            ]
+        },
+        "visual_agent": {
+            "title": "视觉智能体 (VL)",
+            "items": [
+                "无 DOM 交互",
+                "纯视觉感知",
+                "VLM 坐标推断",
+                "支持 Canvas 与游戏"
+            ]
+        },
+        "custom_mcp": {
+            "title": "自定义 MCP",
+            "items": [
+                "本地 MCP 服务",
+                "JS 注入工具",
+                "灵活扩展",
+                "轻量级控制"
+            ]
+        },
+        "playwright_mcp": {
+            "title": "Playwright MCP",
+            "items": [
+                "CDP 标准协议",
+                "无障碍树分析",
+                "告别幻觉",
+                "高精度操作"
+            ]
+        }
+    },
+    "architecture": {
+        "title": "技术架构",
+        "description": "VRT 架起了传统自动化与现代 AI 的桥梁。我们使用 Electron 构建桌面体验，Playwright 进行稳健的浏览器控制，以及 VL API 进行多模态决策。",
+        "visual_input": {
+            "title": "视觉输入",
+            "description": "在每个操作步骤捕获固定的视口 (1920x1080) 截图。"
+        },
+        "multimodal_inference": {
+            "title": "多模态推断",
+            "description": "AI 结合图像 + 提示词返回精确的 (x,y) 坐标或验证置信度。"
+        },
+        "diagram": {
+            "react_frontend": "React 前端",
+            "renderer_process": "渲染进程",
+            "electron_main": "Electron 主进程",
+            "orchestrator": "编排器",
+            "browser_view": "浏览器视图",
+            "target_window": "目标窗口",
+            "recorder_manager": "录制管理器",
+            "state_logic": "状态与逻辑",
+            "playwright": "Playwright自动化",
+            "broad_automation": "通用自动化",
+            "visual_agent": "视觉智能体",
+            "pure_vision": "纯视觉",
+            "mcp_client": "MCP 客户端",
+            "ai_protocol": "AI 协议",
+            "ai_service": "AI 服务",
+            "llm_inference": "大模型推理",
+            "direct_control": "直接控制"
+        }
+    },
+    "roadmap": {
+        "title": "发展路线图",
+        "phase1": {
+            "title": "基础与录制",
+            "items": [
+                "Electron + Playwright 集成",
+                "事件监听 (点击/导航)",
+                "自动截图与 JSON 生成"
+            ]
+        },
+        "phase2": {
+            "title": "AI 大脑与验证",
+            "items": [
+                "接入 VL 多模态 API",
+                "实现语义断言",
+                "置信度评分系统"
+            ]
+        },
+        "phase3": {
+            "title": "生产级 UI",
+            "items": [
+                "调试 vs以此运行模式",
+                "结果仪表板与报告",
+                "CI/CD Webhook 集成"
+            ]
+        }
+    },
+    "timeline_studio": {
+        "live_script": "实时脚本",
+        "auto_generated": "自动生成",
+        "record_next_step": "+ 录制下一步",
+        "debug_mode": "调试模式",
+        "mock_script": {
+            "step_1": "点击右上角的红色 '登录' 按钮",
+            "step_2": "在邮箱输入框中输入 'user@example.com'",
+            "step_3": "验证文本 '欢迎, 张三' 可见"
+        }
+    },
+    "footer": {
+        "copyright": "© 2025 Visual Replay Tester. \"打造自动化 UI 测试体系\"",
+        "documentation": "文档",
+        "api": "API 参考",
+        "contact": "联系我们"
+    },
+    "manual": {
+        "title": "AI 配置指南",
+        "description": "需要在 AI 配置的时候进行的操作"
+    }
+}
